@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Smart Waste Management System" width="100%"/>
+<img src="Assets/banner.svg" alt="Smart Waste Management System" width="100%"/>
 
-<a href="https://github.com/SnehalGulhane/smart-waste">
+<a href="https://github.com/Snehal8208">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=10B981&center=true&vCenter=true&width=700&lines=Real-time+smart+bin+monitoring+%F0%9F%97%91%EF%B8%8F;Overflow+alerts+in+seconds+%F0%9F%9A%A8;7-day+fill+forecasts+with+Random+Forest+%F0%9F%A4%96;Built+for+Nagpur+Municipal+Corporation+%F0%9F%8F%99%EF%B8%8F" alt="Typing animation"/>
 </a>
 
@@ -92,21 +92,21 @@ Download bin status and collection history as CSV. A background thread generates
 
 <div align="center">
 
-<img src="assets/login-page.png" alt="Login page" width="85%"/>
+<img src="Assets/login-page.png" alt="Login page" width="85%"/>
 
 <sub>Login portal with demo accounts · dark, responsive UI</sub>
 
 </div>
 
-> 💡 **Add your own screenshots:** run the app, take screenshots of the Dashboard, Live Map and Reports pages, save them in `assets/` and add them here with
-> `<img src="assets/dashboard.png" width="85%"/>`
+> 💡 **Add your own screenshots:** run the app, take screenshots of the Dashboard, Live Map and Reports pages, save them in `Assets/` and add them here with
+> `<img src="Assets/dashboard.png" width="85%"/>`
 
 ---
 
 ## 🏗️ Architecture
 
 <div align="center">
-  <img src="assets/architecture.svg" alt="System architecture" width="100%"/>
+  <img src="Assets/architecture.svg" alt="System architecture" width="100%"/>
 </div>
 
 ### 🔄 How a bin reading becomes an alert
@@ -134,7 +134,7 @@ sequenceDiagram
 ## 🤖 ML Forecasting
 
 <div align="center">
-  <img src="assets/ml-pipeline.svg" alt="ML pipeline" width="100%"/>
+  <img src="Assets/ml-pipeline.svg" alt="ML pipeline" width="100%"/>
 </div>
 
 | Step | What happens |
@@ -171,7 +171,7 @@ smart-waste/
 ├── 📦 requirements.txt   # Python dependencies
 ├── 🎨 templates/         # login, dashboard, map, zones, alerts, collection, reports, features
 ├── ✨ static/            # style.css, main.js
-└── 🖼️ assets/            # README images
+└── 🖼️ Assets/            # README images
 ```
 
 <details>
@@ -197,8 +197,8 @@ On first run the database is created and seeded with 30 days of readings (4 per 
 
 ```bash
 # 1️⃣ Clone
-git clone https://github.com/Tusharmasane/Smart_Waste_Management_System.git
-cd Smart_Waste_Management_System
+git clone https://github.com/Snehal8208/smart-waste.git
+cd smart-waste
 
 # 2️⃣ (Optional) virtual environment
 python -m venv venv
@@ -272,10 +272,9 @@ Then open **http://localhost:5000** 🎉 (the database is created automatically 
 
 **Snehal Gulhane**
 
-
+[![GitHub](https://img.shields.io/badge/GitHub-Snehal8208-181717?style=for-the-badge&logo=github)](https://github.com/Snehal8208)
 
 ⭐ If you found this project useful, please give it a star!
-
 
 <sub>Made with ♻️ for cleaner cities · Educational project</sub>
 
