@@ -272,7 +272,7 @@ Then open **http://localhost:5000** 🎉 (the database is created automatically 
 
 **Snehal Gulhane**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Tusharmasane-181717?style=for-the-badge&logo=github)](https://github.com/Tusharmasane)
+
 
 ⭐ If you found this project useful, please give it a star!
 
