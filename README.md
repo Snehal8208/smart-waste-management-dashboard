@@ -1,38 +1,25 @@
 <div align="center">
 
-<!-- Project Header Banner -->
-<img src="banner.jpg" alt="Smart Waste Management Banner" width="100%" />
+<img src="assets/banner.svg" alt="Smart Waste Management System" width="100%"/>
 
-<!-- Animated Typing Subtitle -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00B894&center=true&vCenter=true&width=650&lines=Real-Time+IoT+Waste+Analytics+Dashboard;Modeled+on+Nagpur+Municipal+Corporation+(NMC);5+Zones+%E2%80%A2+50+Smart+Bins+%E2%80%A2+Random+Forest+ML" alt="Typing SVG" />
+<a href="https://github.com/Tusharmasane/smart-waste">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=10B981&center=true&vCenter=true&width=700&lines=Real-time+smart+bin+monitoring+%F0%9F%97%91%EF%B8%8F;Overflow+alerts+in+seconds+%F0%9F%9A%A8;7-day+fill+forecasts+with+Random+Forest+%F0%9F%A4%96;Built+for+Nagpur+Municipal+Corporation+%F0%9F%8F%99%EF%B8%8F" alt="Typing animation"/>
+</a>
 
 <br/>
 
-<!-- Tech Stack Badges -->
-<p>
-  <img src="https://img.shields.io/badge/PYTHON-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FLASK-3.0-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLITE-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/SCIKIT--LEARN-1.5-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/CHART.JS-4.4-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/LEAFLET-1.9-199900?style=for-the-badge&logo=leaflet&logoColor=white" />
-</p>
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3.0-000000?style=for-the-badge&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.5-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-4.4-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-1.9-199900?style=for-the-badge&logo=leaflet&logoColor=white)
 
-<!-- Status Badges -->
-<p>
-  <img src="https://img.shields.io/badge/status-active-00B894?style=flat-square" />
-  <img src="https://img.shields.io/badge/license-educational-0984E3?style=flat-square" />
-  <img src="https://img.shields.io/badge/made%20with-%E2%9D%A4-e74c3c?style=flat-square" />
-</p>
+![Status](https://img.shields.io/badge/status-active-10b981?style=flat-square)
+![License](https://img.shields.io/badge/license-educational-blue?style=flat-square)
+![Made with love](https://img.shields.io/badge/made%20with-%E2%9D%A4-red?style=flat-square)
 
-<!-- Quick Links -->
-<p>
-  <a href="#-features">✨ Features</a> ·
-  <a href="#-architecture">🏗️ Architecture</a> ·
-  <a href="#-ml-forecasting">🤖 ML</a> ·
-  <a href="#-quick-start">🚀 Quick Start</a> ·
-  <a href="#-api-reference">🔌 API</a>
-</p>
+**[✨ Features](#-features) · [🏗️ Architecture](#%EF%B8%8F-architecture) · [🤖 ML](#-ml-forecasting) · [🚀 Quick Start](#-quick-start) · [🔌 API](#-api-reference)**
 
 </div>
 
@@ -40,56 +27,143 @@
 
 ## 📖 About
 
-**Smart Waste Management System** is a web dashboard that helps a city monitor its waste bins in real time. Sensors (simulated here) report how full each bin is, the system raises alerts before bins overflow, tracks collection trips, shows every bin on a live map, and uses machine learning to predict how full each zone will be over the next 7 days.
+**Smart Waste Management System** is a web dashboard that helps a city monitor its waste bins in real time. Sensors (simulated here) report how full each bin is, the system raises **alerts** before bins overflow, tracks **collection trips**, shows every bin on a **live map**, and uses **machine learning** to predict how full each zone will be over the next 7 days.
 
-It is modelled on **5 zones of Nagpur** with **50 smart bins**, **30 days of historical data**, and a background simulator that keeps the data alive.
+It is modelled on **5 zones of Nagpur** with **50 smart bins**, 30 days of historical data, and a background simulator that keeps the data alive.
 
-> 🗑️ **50 smart bins** · 📍 **5 city zones** · ⏱️ **30 s sensor refresh** · 🔮 **7-day forecast**
+<div align="center">
+
+| 🗑️ **50** smart bins | 📍 **5** city zones | ⏱️ **30 s** sensor refresh | 🔮 **7-day** forecast |
+|:---:|:---:|:---:|:---:|
+
+</div>
 
 ---
 
 ## ✨ Features
 
-| Feature | Description |
-| :--- | :--- |
-| 📊 **Live Dashboard** | Instant KPIs: total bins, overflow & critical bins, average fill level, efficiency, open alerts, and today's collections. |
-| 🗺️ **Interactive Map** | Every bin plotted on a Leaflet map, colour-coded by fill level: 🟢 under 50% · 🟠 50–80% · 🔴 over 80%. |
-| 📍 **Zone Analysis** | Compare all 5 zones by average fill, peak fill, overflow count, and efficiency. |
-| 🚨 **Smart Alerts** | `HIGH_FILL` and `OVERFLOW` alerts are raised automatically and auto-resolve once the bin is emptied. Staff can also resolve them manually. |
-| 🚛 **Collection Log** | Paginated history of which vehicle and driver collected how many kg from which bin. |
-| 🤖 **ML Forecasting** | Random Forest predicts the next 7 days of fill levels per zone, shown on a trend chart. |
-| 🔐 **Role-Based Access** | Three roles: `admin`, `supervisor`, `viewer`. Only admin/supervisor can resolve alerts or trigger a simulation tick. |
-| ⬇️ **CSV Export + 📡 IoT Simulator** | Download bin status and collection history as CSV. A background thread generates fresh sensor readings every 30 seconds. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Live Dashboard
+Instant KPIs: total bins, overflow & critical bins, average fill level, efficiency, open alerts and today's collections.
+
+### 🗺️ Interactive Map
+Every bin plotted on a Leaflet map, colour-coded by fill level:
+🟢 under 50% &nbsp; 🟠 50–80% &nbsp; 🔴 over 80%
+
+### 📍 Zone Analysis
+Compare all 5 zones by average fill, peak fill, overflow count and efficiency.
+
+</td>
+<td width="50%" valign="top">
+
+### 🚨 Smart Alerts
+`HIGH_FILL` and `OVERFLOW` alerts are raised automatically and **auto-resolve** once the bin is emptied. Staff can also resolve them manually.
+
+### 🚛 Collection Log
+Paginated history of which vehicle and driver collected how many kg from which bin.
+
+### 🤖 ML Forecasting
+Random Forest predicts the next 7 days of fill levels per zone, shown on a trend chart.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🔐 Role-Based Access
+Three roles: **admin**, **supervisor**, **viewer**. Only admin/supervisor can resolve alerts or trigger a simulation tick.
+
+</td>
+<td valign="top">
+
+### ⬇️ CSV Export + 📡 IoT Simulator
+Download bin status and collection history as CSV. A background thread generates fresh sensor readings every 30 seconds.
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🖼️ Preview
 
-*Login portal with demo accounts · dark, responsive UI*
+<div align="center">
 
-> 💡 **Add your own screenshots:** run the app, take screenshots of the Dashboard, Live Map and Reports pages, save them in `assets/` and add them here with:
-> `<img src="assets/dashboard.png" width="85%" />`
+<img src="assets/login-page.png" alt="Login page" width="85%"/>
+
+<sub>Login portal with demo accounts · dark, responsive UI</sub>
+
+</div>
+
+> 💡 **Add your own screenshots:** run the app, take screenshots of the Dashboard, Live Map and Reports pages, save them in `assets/` and add them here with
+> `<img src="assets/dashboard.png" width="85%"/>`
 
 ---
 
 ## 🏗️ Architecture
 
+<div align="center">
+  <img src="assets/architecture.svg" alt="System architecture" width="100%"/>
+</div>
+
+### 🔄 How a bin reading becomes an alert
+
 ```mermaid
-flowchart LR
-    A[📡 IoT Simulator<br/>simulator.py] --> B[(🗄️ SQLite DB<br/>waste_mgmt.db)]
-    B --> C[🐍 Flask Backend<br/>app.py]
-    B --> D[🤖 ML Model<br/>ml_model.py]
-    D --> C
-    C --> E[🎨 Dashboard UI<br/>Chart.js + Leaflet.js]
+sequenceDiagram
+    autonumber
+    participant S as 📡 Simulator
+    participant D as 🗄️ SQLite
+    participant F as ⚙️ Flask API
+    participant U as 🖥️ Dashboard
+    loop every 30 seconds
+        S->>D: insert new fill / weight / temp reading
+        S->>D: fill > 80% and no open alert? create alert
+        S->>D: fill < 50%? auto-resolve alert
+    end
+    U->>F: GET /api/dashboard/kpis
+    F->>D: latest reading per bin
+    D-->>F: rows
+    F-->>U: JSON → KPI cards, charts, map
+```
 
-    flowchart TD
-    S[Sensor Tick / Reading] --> DB[(Insert into bin_status)]
-    DB --> CHK{Fill Level?}
-    CHK -->|>= 80%| OV[Raise OVERFLOW Alert]
-    CHK -->|50% - 79%| HF[Raise HIGH_FILL Alert]
-    CHK -->|< 50%| OK[Auto-Resolve Open Alerts]
+---
 
-   smart-waste/
+## 🤖 ML Forecasting
+
+<div align="center">
+  <img src="assets/ml-pipeline.svg" alt="ML pipeline" width="100%"/>
+</div>
+
+| Step | What happens |
+|------|--------------|
+| **1. Aggregate** | Daily average fill level per zone from `bin_status` |
+| **2. Features** | Day of week / month, week of year, month, lags (1, 2, 7 days), rolling means (3 and 7 days) |
+| **3. Scale** | `StandardScaler` |
+| **4. Train** | `RandomForestRegressor` (120 trees, max depth 6, `random_state=42`) |
+| **5. Forecast** | Predicts day by day, feeding each prediction back in as the next lag; clamped to 5–95% |
+
+If there is too little data, a simple linear fallback is used.
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|:------|:-----------|
+| 🐍 Backend | Python, Flask 3, Flask-Cors |
+| 🗄️ Database | SQLite (WAL mode) |
+| 🧠 Machine Learning | scikit-learn, pandas, NumPy |
+| 🎨 Frontend | HTML, CSS, JavaScript, Chart.js 4.4, Leaflet 1.9 |
+
+---
+
+## 📁 Project Structure
+
+```text
+smart-waste/
 ├── 📄 app.py             # Flask app: routes, auth, REST APIs, CSV export
 ├── 🗄️ database.py        # SQLite schema + seed data
 ├── 🤖 ml_model.py        # Feature engineering + Random Forest forecast
@@ -98,30 +172,111 @@ flowchart LR
 ├── 🎨 templates/         # login, dashboard, map, zones, alerts, collection, reports, features
 ├── ✨ static/            # style.css, main.js
 └── 🖼️ assets/            # README images
+```
 
-## 📖 About
+<details>
+<summary><b>🗄️ Database schema (click to expand)</b></summary>
+<br/>
 
-**Smart Waste Management System** is an IoT-enabled full-stack web dashboard modeled on the **Nagpur# Smart Waste Management Analytics Dashboard
+| Table | Purpose |
+|-------|---------|
+| `zones` | 5 Nagpur zones with coordinates, area and population |
+| `bins` | 50 bins with location, capacity and type (General / Recyclable / Organic / Hazardous) |
+| `bin_status` | Time-series sensor readings: fill level, weight, temperature |
+| `alerts` | Overflow / high-fill / sensor-error alerts with severity and resolved state |
+| `collection_log` | Collection records: vehicle, driver, kg, time |
+| `users` | Accounts with role and SHA-256 hashed password |
 
-A web-based Smart Waste Management Analytics Dashboard modeled on the Nagpur Municipal Corporation. It monitors **50 waste bins across 5 zones** with **3 user roles** (Admin, Supervisor, and Viewer), combines simulated IoT sensor data with interactive visualizations, and uses a **Random Forest** model to forecast 7-day bin fill levels.
+On first run the database is created and seeded with 30 days of readings (4 per bin per day), alerts and collection history.
 
-## Tech Stack
-- **Backend:** Python, Flask, SQLite
-- **Frontend:** HTML, CSS, JavaScript, Chart.js, Leaflet
-- **Machine Learning & Data:** Random Forest (7-day fill-level forecasting), Python IoT Sensor Simulator
+</details>
 
-## Features
-- Role-based access (Admin, Supervisor, Viewer)
-- Zone-wise and bin-wise waste level tracking across 5 zones and 50 bins
-- Interactive charts and map view
-- 7-day fill-level forecasting
-- CSV data export
+---
 
-## How to Run Locally
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/Snehal8208/smart-waste-management-dashboard.git](https://github.com/Snehal8208/smart-waste-management-dashboard.git)
-   cd smart-waste-management-dashboard
+## 🚀 Quick Start
+
+```bash
+# 1️⃣ Clone
+git clone https://github.com/Tusharmasane/Smart_Waste_Management_System.git
+cd Smart_Waste_Management_System
+
+# 2️⃣ (Optional) virtual environment
+python -m venv venv
+source venv/bin/activate        # Windows: venv\Scripts\activate
+
+# 3️⃣ Install dependencies
+pip install -r requirements.txt
+
+# 4️⃣ Run
+python app.py
+```
+
+Then open **http://localhost:5000** 🎉 (the database is created automatically on first run).
+
+> **Requires Python 3.10+** (the code uses `int | None` type hints). The map and charts load Chart.js and Leaflet from a CDN, so you need an internet connection.
+
+### 🔑 Demo Accounts
+
+| Role | Username | Password |
+|:----:|:--------:|:--------:|
+| 👑 Admin | `admin` | `admin123` |
+| 🧑‍💼 Supervisor | `supervisor` | `sup123` |
+| 👀 Viewer | `viewer` | `view123` |
+
+> ⚠️ Demo credentials for local use only. Change them before any real deployment.
+
+---
+
+## 🔌 API Reference
+
+<details>
+<summary><b>All endpoints (login required) – click to expand</b></summary>
+<br/>
+
+| Method | Endpoint | Description |
+|:------:|----------|-------------|
+| `GET` | `/api/dashboard/kpis` | Dashboard summary numbers |
+| `GET` | `/api/map/bins` | All bins with latest fill and colour |
+| `GET` | `/api/zones/summary` | Per-zone statistics |
+| `GET` | `/api/alerts?resolved=0\|1` | Open or resolved alerts |
+| `POST` | `/api/alerts/resolve/<id>` | Resolve an alert 🔒 *admin / supervisor* |
+| `GET` | `/api/collection?page=&per_page=` | Paginated collection log |
+| `GET` | `/api/ml/forecast?zone_id=` | 7-day forecast (one zone or city-wide) |
+| `GET` | `/api/ml/all_zones_forecast` | 7-day forecast for all zones |
+| `GET` | `/api/charts/trend` | 30-day trend chart data |
+| `GET` | `/api/charts/zone_bar` | Zone comparison chart data |
+| `POST` | `/api/simulate/tick` | Trigger one simulation tick 🔒 *admin / supervisor* |
+| `GET` | `/api/export/bins` | Download bins CSV |
+| `GET` | `/api/export/collection` | Download collection log CSV |
+
+</details>
+
+---
+
+## 🔮 Roadmap
+
+- [x] Live dashboard, map, alerts and collection log
+- [x] Random Forest 7-day forecasting
+- [x] Role-based access and CSV export
+- [ ] Connect real IoT sensors (MQTT / HTTP)
+- [ ] Collection route optimisation
+- [ ] Salted password hashing and secrets via environment variables
+- [ ] Model evaluation metrics (MAE / RMSE) and per-bin forecasts
+- [ ] Docker support and cloud deployment
+
+---
+
+## 👤 Author
+
 <div align="center">
 
+**Snehal Gulhane**
 
+[![GitHub](https://img.shields.io/badge/GitHub-Tusharmasane-181717?style=for-the-badge&logo=github)](https://github.com/Tusharmasane)
+
+⭐ If you found this project useful, please give it a star!
+
+
+<sub>Made with ♻️ for cleaner cities · Educational project</sub>
+
+</div>
