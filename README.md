@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Smart Waste Management System" width="100%"/>
 
-<a href="https://github.com/Tusharmasane/smart-waste">
+<a href="https://github.com/SnehalGulhane/smart-waste">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=10B981&center=true&vCenter=true&width=700&lines=Real-time+smart+bin+monitoring+%F0%9F%97%91%EF%B8%8F;Overflow+alerts+in+seconds+%F0%9F%9A%A8;7-day+fill+forecasts+with+Random+Forest+%F0%9F%A4%96;Built+for+Nagpur+Municipal+Corporation+%F0%9F%8F%99%EF%B8%8F" alt="Typing animation"/>
 </a>
 
