@@ -1,28 +1,7 @@
-# Smart Waste Management Analytics Dashboard
-
-A web-based Smart Waste Management Analytics Dashboard modeled on the Nagpur Municipal Corporation. It monitors **50 waste bins across 5 zones** with **3 user roles** (Admin, Supervisor, and Viewer), combines simulated IoT sensor data with interactive visualizations, and uses a **Random Forest** model to forecast 7-day bin fill levels.
-
-## Tech Stack
-- **Backend:** Python, Flask, SQLite
-- **Frontend:** HTML, CSS, JavaScript, Chart.js, Leaflet
-- **Machine Learning & Data:** Random Forest (7-day fill-level forecasting), Python IoT Sensor Simulator
-
-## Features
-- Role-based access (Admin, Supervisor, Viewer)
-- Zone-wise and bin-wise waste level tracking across 5 zones and 50 bins
-- Interactive charts and map view
-- 7-day fill-level forecasting
-- CSV data export
-
-## How to Run Locally
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/Snehal8208/smart-waste-management-dashboard.git](https://github.com/Snehal8208/smart-waste-management-dashboard.git)
-   cd smart-waste-management-dashboard
 <div align="center">
 
-<!-- Header Banner (Uses Capsule Render for an instant dynamic SVG banner—no image upload needed!) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:006a4e,100:00b894&height=200&section=header&text=Smart%20Waste%20Management&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=IoT%20Bin%20Monitoring%20%E2%80%A2%20Live%20Alerts%20%E2%80%A2%207-Day%20ML%20Forecasting&descAlignY=62&descSize=17" width="100%" />
+<!-- Project Header Banner -->
+<img src="banner.jpg" alt="Smart Waste Management Banner" width="100%" />
 
 <!-- Animated Typing Subtitle -->
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00B894&center=true&vCenter=true&width=650&lines=Real-Time+IoT+Waste+Analytics+Dashboard;Modeled+on+Nagpur+Municipal+Corporation+(NMC);5+Zones+%E2%80%A2+50+Smart+Bins+%E2%80%A2+Random+Forest+ML" alt="Typing SVG" />
@@ -51,7 +30,7 @@ A web-based Smart Waste Management Analytics Dashboard modeled on the Nagpur Mun
   <a href="#-about">📖 About</a> •
   <a href="#-key-features">✨ Features</a> •
   <a href="#-system-architecture">🏗️ Architecture</a> •
-  <a href="#-ml-forecasting">🤖 ML</a> •
+  <a href="#-ml-forecasting">🤖 ML Forecasting</a> •
   <a href="#-quick-start">🚀 Quick Start</a> •
   <a href="#-api-endpoints">🔌 API</a>
 </p>
@@ -62,29 +41,27 @@ A web-based Smart Waste Management Analytics Dashboard modeled on the Nagpur Mun
 
 ## 📖 About
 
-**Smart Waste Management System** is a full-stack web analytics dashboard modeled on the **Nagpur Municipal Corporation (NMC)**. It monitors **50 simulated IoT waste bins across 5 zones** in real time, provides role-based dashboards (**Admin, Supervisor, and Viewer**), visualizes live bin locations on an interactive map, and uses a **Random Forest** model to forecast 7-day fill levels so municipal teams can optimize collection routes before bins overflow.
+**Smart Waste Management System** is an IoT-enabled full-stack web dashboard modeled on the **Nagpur# Smart Waste Management Analytics Dashboard
 
----
+A web-based Smart Waste Management Analytics Dashboard modeled on the Nagpur Municipal Corporation. It monitors **50 waste bins across 5 zones** with **3 user roles** (Admin, Supervisor, and Viewer), combines simulated IoT sensor data with interactive visualizations, and uses a **Random Forest** model to forecast 7-day bin fill levels.
 
-## ✨ Key Features
+## Tech Stack
+- **Backend:** Python, Flask, SQLite
+- **Frontend:** HTML, CSS, JavaScript, Chart.js, Leaflet
+- **Machine Learning & Data:** Random Forest (7-day fill-level forecasting), Python IoT Sensor Simulator
 
-| Feature | Description |
-| :--- | :--- |
-| 📡 **IoT Sensor Simulation** | Generates live bin fill-level updates across 5 zones and 50 waste bins (`simulator.py`). |
-| 🗺️ **Interactive Map View** | Color-coded bin locations using **Leaflet.js** to spot critical bins at a glance. |
-| 📊 **Real-Time Analytics** | Dynamic zone-wise charts and trends powered by **Chart.js**. |
-| 🤖 **7-Day ML Forecasting** | Predicts future bin fill levels using **Random Forest** (`ml_model.py`). |
-| 🔐 **Role-Based Access Control** | Secure login with tailored views for **Admin**, **Supervisor**, and **Viewer**. |
-| 📥 **One-Click CSV Export** | Download structured bin data and reports for offline Excel/SQL analysis. |
+## Features
+- Role-based access (Admin, Supervisor, Viewer)
+- Zone-wise and bin-wise waste level tracking across 5 zones and 50 bins
+- Interactive charts and map view
+- 7-day fill-level forecasting
+- CSV data export
 
----
+## How to Run Locally
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Snehal8208/smart-waste-management-dashboard.git](https://github.com/Snehal8208/smart-waste-management-dashboard.git)
+   cd smart-waste-management-dashboard
+<div align="center">
 
-## 🏗️ System Architecture
 
-```mermaid
-flowchart LR
-    A[IoT Bin Simulator<br/>simulator.py] --> B[(SQLite Database<br/>waste_mgmt.db)]
-    B --> C[Flask Backend<br/>app.py]
-    B --> D[Random Forest ML<br/>ml_model.py]
-    D --> C
-    C --> E[Interactive Dashboard<br/>Chart.js + Leaflet.js]
